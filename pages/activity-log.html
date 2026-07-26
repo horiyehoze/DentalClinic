@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>لاگ فعالیت کاربران</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="profile">
+
+<img src="../assets/images/admin.png">
+
+<h2>گزارش فعالیت کاربران</h2>
+
+</div>
+
+<ul>
+
+<li><a href="#">ورود کاربران</a></li>
+
+<li><a href="#">خروج کاربران</a></li>
+
+<li><a href="#">ویرایش اطلاعات</a></li>
+
+<li><a href="#">حذف اطلاعات</a></li>
+
+<li><a href="#">ثبت اطلاعات</a></li>
+
+<li><a href="#">گزارش کامل</a></li>
+
+</ul>
+
+</aside>
+
+<main class="content">
+
+<h1>لاگ فعالیت کاربران</h1>
+
+<div class="top-actions">
+
+<input type="date">
+
+<input type="date">
+
+<select>
+
+<option>همه کاربران</option>
+
+<option>مدیر</option>
+
+<option>پذیرش</option>
+
+<option>پزشک</option>
+
+</select>
+
+<button class="primary-btn">
+
+جستجو
+
+</button>
+
+</div>
+
+<table class="activity-table">
+
+<thead>
+
+<tr>
+
+<th>کاربر</th>
+
+<th>عملیات</th>
+
+<th>بخش</th>
+
+<th>تاریخ</th>
+
+<th>ساعت</th>
+
+<th>IP</th>
+
+<th>وضعیت</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>admin</td>
+
+<td>ورود</td>
+
+<td>سیستم</td>
+
+<td>1404/08/20</td>
+
+<td>09:15</td>
+
+<td>192.168.1.12</td>
+
+<td><span class="paid">موفق</span></td>
+
+</tr>
+
+<tr>
+
+<td>Reception</td>
+
+<td>ثبت بیمار</td>
+
+<td>بیماران</td>
+
+<td>1404/08/20</td>
+
+<td>10:41</td>
+
+<td>192.168.1.25</td>
+
+<td><span class="paid">ثبت شد</span></td>
+
+</tr>
+
+<tr>
+
+<td>Doctor</td>
+
+<td>ویرایش پرونده</td>
+
+<td>پرونده بیمار</td>
+
+<td>1404/08/20</td>
+
+<td>12:18</td>
+
+<td>192.168.1.30</td>
+
+<td><span class="paid">انجام شد</span></td>
+
+</tr>
+
+<tr>
+
+<td>Admin</td>
+
+<td>حذف نوبت</td>
+
+<td>نوبت دهی</td>
+
+<td>1404/08/20</td>
+
+<td>14:55</td>
+
+<td>192.168.1.12</td>
+
+<td><span class="unpaid">لغو شد</span></td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</main>
+
+</div>
+
+<script src="../js/main.js"></script>
+
+</body>
+
+</html>

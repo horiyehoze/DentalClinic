@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1001,
+    "name": "علی رضایی",
+    "nationalCode": "0012345678",
+    "phone": "09121234567",
+    "gender": "مرد",
+    "doctor": "دکتر شیما سلطان زاده",
+    "image": "../assets/images/patients/patient1.jpg"
+  },
+  {
+    "id": 1002,
+    "name": "زهرا محمدی",
+    "nationalCode": "0023456789",
+    "phone": "09123334455",
+    "gender": "زن",
+    "doctor": "دکتر بیتا میرسلطانی",
+    "image": "../assets/images/patients/patient2.jpg"
+  },
+  {
+    "id": 1003,
+    "name": "محمد احمدی",
+    "nationalCode": "0034567891",
+    "phone": "09124445566",
+    "gender": "مرد",
+    "doctor": "دکتر حسین گلزاری",
+    "image": "../assets/images/patients/patient3.jpg"
+  }
+]
+[
+  {
+    "id":1001,
+    "name":"علی رضایی",
+    "nationalCode":"0012345678",
+    "phone":"09121234567",
+    "gender":"مرد",
+    "doctor":"دکتر شیما سلطان زاده",
+    "lastVisit":"1404/08/18"
+  },
+  {
+    "id":1002,
+    "name":"زهرا محمدی",
+    "nationalCode":"1234567890",
+    "phone":"09129876543",
+    "gender":"زن",
+    "doctor":"دکتر بیتا میرسلطانی",
+    "lastVisit":"1404/08/19"
+  }
+]
+[
+ {
+  "name":"علی رضایی",
+  "nationalCode":"0012345678",
+  "phone":"09121234567",
+  "doctor":"دکتر شیما سلطان زاده",
+  "lastVisit":"1404/08/18"
+ },
+ {
+  "name":"زهرا محمدی",
+  "nationalCode":"1234567890",
+  "phone":"09129876543",
+  "doctor":"دکتر بیتا میرسلطانی",
+  "lastVisit":"1404/08/19"
+ }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "دکتر شیما سلطان زاده",
+    "specialty": "دندانپزشک عمومی",
+    "phone": "021-11111111",
+    "email": "shima@clinic.com",
+    "room": "101",
+    "image": "../../assets/images/doctors/shima.jpg"
+  },
+  {
+    "name": "دکتر بیتا میرسلطانی",
+    "specialty": "متخصص درمان ریشه",
+    "phone": "021-22222222",
+    "email": "bita@clinic.com",
+    "room": "102",
+    "image": "../../assets/images/doctors/bita.jpg"
+  },
+  {
+    "name": "دکتر حسین گلزاری",
+    "specialty": "متخصص جراحی دهان",
+    "phone": "021-33333333",
+    "email": "hossein@clinic.com",
+    "room": "103",
+    "image": "../../assets/images/doctors/hossein.jpg"
+  },
+  {
+    "name": "دکتر فرهود معصومی",
+    "specialty": "متخصص ارتودنسی",
+    "phone": "021-44444444",
+    "email": "farhood@clinic.com",
+    "room": "104",
+    "image": "../../assets/images/doctors/farhood.jpg"
+  },
+  {
+    "name": "دکتر پویا باقری",
+    "specialty": "متخصص پروتز",
+    "phone": "021-55555555",
+    "email": "pouya@clinic.com",
+    "room": "105",
+    "image": "../../assets/images/doctors/pouya.jpg"
+  },
+  {
+    "name": "دکتر فرزاد یحیی پور",
+    "specialty": "متخصص ایمپلنت",
+    "phone": "021-66666666",
+    "email": "farzad@clinic.com",
+    "room": "106",
+    "image": "../../assets/images/doctors/farzad.jpg"
+  },
+  {
+    "name": "دکتر لیلا حسن بیگی",
+    "specialty": "متخصص کودکان",
+    "phone": "021-77777777",
+    "email": "leila@clinic.com",
+    "room": "107",
+    "image": "../../assets/images/doctors/leila.jpg"
+  },
+  {
+    "name": "دکتر سید مهدی انگجی",
+    "specialty": "متخصص لثه",
+    "phone": "021-88888888",
+    "email": "seyed@clinic.com",
+    "room": "108",
+    "image": "../../assets/images/doctors/seyed.jpg"
+  },
+  {
+    "name": "دکتر مونا نوروزی",
+    "specialty": "متخصص زیبایی",
+    "phone": "021-99999999",
+    "email": "mona@clinic.com",
+    "room": "109",
+    "image": "../../assets/images/doctors/mona.jpg"
+  }
+]

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مدیریت نوبت ها</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<h2>مدیریت نوبت ها</h2>
+
+<ul>
+
+<li><a href="#">امروز</a></li>
+
+<li><a href="#">هفتگی</a></li>
+
+<li><a href="#">ماهانه</a></li>
+
+<li><a href="#">رزرو جدید</a></li>
+
+<li><a href="#">نوبت های لغو شده</a></li>
+
+<li><a href="#">صف انتظار</a></li>
+
+<li><a href="#">گزارشات</a></li>
+
+</ul>
+
+</aside>
+
+<main class="content">
+
+<h1>
+
+مدیریت نوبت ها
+
+</h1>
+
+<div class="dashboard-cards">
+
+<div class="dash-card">
+
+<h2>58</h2>
+
+<p>کل نوبت های امروز</p>
+
+</div>
+
+<div class="dash-card">
+
+<h2>7</h2>
+
+<p>لغو شده</p>
+
+</div>
+
+<div class="dash-card">
+
+<h2>13</h2>
+
+<p>در انتظار</p>
+
+</div>
+
+<div class="dash-card">
+
+<h2>38</h2>
+
+<p>تایید شده</p>
+
+</div>
+
+</div>
+
+<table class="appointment-table">
+
+<thead>
+
+<tr>
+
+<th>بیمار</th>
+
+<th>پزشک</th>
+
+<th>تاریخ</th>
+
+<th>ساعت</th>
+
+<th>وضعیت</th>
+
+<th>عملیات</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>علی رضایی</td>
+
+<td>دکتر شیما سلطان زاده</td>
+
+<td>1404/08/20</td>
+
+<td>18:00</td>
+
+<td><span class="status success">تایید شده</span></td>
+
+<td>
+
+<button class="edit-btn">ویرایش</button>
+
+<button class="delete-btn">لغو</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>محمد احمدی</td>
+
+<td>دکتر بیتا میرسلطانی</td>
+
+<td>1404/08/20</td>
+
+<td>18:30</td>
+
+<td><span class="status waiting">در انتظار</span></td>
+
+<td>
+
+<button class="edit-btn">ویرایش</button>
+
+<button class="delete-btn">لغو</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</main>
+
+</div>
+
+<script src="../js/main.js"></script>
+
+</body>
+
+</html>

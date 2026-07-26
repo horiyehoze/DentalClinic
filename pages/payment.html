@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>پرداخت و صندوق</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="profile">
+
+<img src="../assets/images/admin.png">
+
+<h2>صندوق و پرداخت</h2>
+
+</div>
+
+<ul>
+
+<li><a href="#">ثبت پرداخت</a></li>
+
+<li><a href="#">پرداخت نقدی</a></li>
+
+<li><a href="#">کارتخوان</a></li>
+
+<li><a href="#">پرداخت آنلاین</a></li>
+
+<li><a href="#">اقساط</a></li>
+
+<li><a href="#">بیمه</a></li>
+
+<li><a href="#">رسیدها</a></li>
+
+</ul>
+
+</aside>
+
+<main class="content">
+
+<h1>
+
+مدیریت پرداخت
+
+</h1>
+
+<form class="payment-form">
+
+<div class="input-box">
+
+<label>نام بیمار</label>
+
+<input type="text">
+
+</div>
+
+<div class="input-box">
+
+<label>پزشک</label>
+
+<select>
+
+<option>انتخاب پزشک</option>
+
+<option>دکتر شیما سلطان زاده</option>
+
+<option>دکتر بیتا میرسلطانی</option>
+
+<option>دکتر حسین گلزاری</option>
+
+<option>دکتر فرهود معصومی</option>
+
+<option>دکتر پویا باقری</option>
+
+<option>دکتر فرزاد یحیی پور</option>
+
+<option>دکتر لیلا حسن بیگی</option>
+
+<option>دکتر سید مهدی انگجی</option>
+
+<option>دکتر مونا نوروزی</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>نوع درمان</label>
+
+<input type="text">
+
+</div>
+
+<div class="input-box">
+
+<label>مبلغ (تومان)</label>
+
+<input type="number">
+
+</div>
+
+<div class="input-box">
+
+<label>روش پرداخت</label>
+
+<select>
+
+<option>نقدی</option>
+
+<option>کارتخوان</option>
+
+<option>آنلاین</option>
+
+<option>اقساط</option>
+
+<option>بیمه</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>تخفیف (%)</label>
+
+<input type="number">
+
+</div>
+
+<div class="input-box full">
+
+<label>توضیحات</label>
+
+<textarea rows="5"></textarea>
+
+</div>
+
+<button type="submit">
+
+ثبت پرداخت
+
+</button>
+
+</form>
+
+<table class="payment-table">
+
+<thead>
+
+<tr>
+
+<th>شماره</th>
+
+<th>بیمار</th>
+
+<th>مبلغ</th>
+
+<th>روش</th>
+
+<th>وضعیت</th>
+
+<th>عملیات</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>1001</td>
+
+<td>علی رضایی</td>
+
+<td>12,500,000</td>
+
+<td>کارتخوان</td>
+
+<td><span class="paid">موفق</span></td>
+
+<td>
+
+<button class="print-btn">چاپ رسید</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>1002</td>
+
+<td>زهرا محمدی</td>
+
+<td>8,000,000</td>
+
+<td>نقدی</td>
+
+<td><span class="paid">موفق</span></td>
+
+<td>
+
+<button class="print-btn">چاپ رسید</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</main>
+
+</div>
+
+<script src="../js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مدیریت بیماران</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="profile">
+
+<img src="../assets/images/admin.png">
+
+<h2>مدیریت بیماران</h2>
+
+</div>
+
+<ul>
+
+<li><a href="admin-dashboard.html"><i class="fa-solid fa-house"></i> داشبورد</a></li>
+
+<li><a href="#"><i class="fa-solid fa-user-plus"></i> بیمار جدید</a></li>
+
+<li><a href="#"><i class="fa-solid fa-users"></i> همه بیماران</a></li>
+
+<li><a href="#"><i class="fa-solid fa-file-medical"></i> پرونده ها</a></li>
+
+<li><a href="#"><i class="fa-solid fa-print"></i> چاپ</a></li>
+
+</ul>
+
+</aside>
+
+<main class="content">
+
+<h1>
+
+مدیریت بیماران
+
+</h1>
+<p class="live-time">
+تعداد بیماران:
+<span id="patientCounter">0</span>
+</p>
+<div class="top-actions">
+
+<input type="text" placeholder="جستجوی بیمار...">
+
+<button class="primary-btn">
+
+<i class="fa-solid fa-user-plus"></i>
+
+ثبت بیمار جدید
+
+</button>
+
+</div>
+
+<div id="patientContainer" class="patient-grid"></div>
+
+</main>
+
+</div>
+
+<script src="../js/main.js"></script>
+
+</body>
+
+</html>

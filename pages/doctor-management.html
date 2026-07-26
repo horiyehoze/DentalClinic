@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مدیریت پزشکان</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="profile">
+
+<img src="../assets/images/admin.png">
+
+<h2>
+
+مدیریت پزشکان
+
+</h2>
+
+</div>
+
+<ul>
+
+<li><a href="admin-dashboard.html"><i class="fa-solid fa-house"></i> داشبورد</a></li>
+
+<li><a href="#"><i class="fa-solid fa-user-plus"></i> افزودن پزشک</a></li>
+
+<li><a href="#"><i class="fa-solid fa-users"></i> لیست پزشکان</a></li>
+
+<li><a href="#"><i class="fa-solid fa-calendar-days"></i> برنامه کاری</a></li>
+
+<li><a href="#"><i class="fa-solid fa-chart-line"></i> عملکرد</a></li>
+
+</ul>
+
+</aside>
+
+<main class="content">
+
+<h1>
+
+مدیریت پزشکان
+
+</h1>
+
+<div class="top-actions">
+
+<input type="text" placeholder="جستجوی پزشک...">
+
+<button class="primary-btn">
+
+<i class="fa-solid fa-user-plus"></i>
+
+ثبت پزشک جدید
+
+</button>
+
+</div>
+
+<table class="doctor-table">
+
+<thead>
+
+<tr>
+
+<th>تصویر</th>
+
+<th>نام پزشک</th>
+
+<th>تخصص</th>
+
+<th>کد نظام</th>
+
+<th>وضعیت</th>
+
+<th>عملیات</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td><img src="../assets/images/doctors/shima.jpg" class="doctor-img"></td>
+
+<td>دکتر شیما سلطان زاده</td>
+
+<td>دندانپزشک عمومی</td>
+
+<td>154808</td>
+
+<td><span class="status-online">فعال</span></td>
+
+<td>
+
+<button class="view-btn">مشاهده</button>
+
+<button class="edit-btn">ویرایش</button>
+
+<button class="delete-btn">حذف</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td><img src="../assets/images/doctors/bita.jpg" class="doctor-img"></td>
+
+<td>دکتر بیتا میرسلطانی</td>
+
+<td>درمان ریشه</td>
+
+<td>101148</td>
+
+<td><span class="status-online">فعال</span></td>
+
+<td>
+
+<button class="view-btn">مشاهده</button>
+
+<button class="edit-btn">ویرایش</button>
+
+<button class="delete-btn">حذف</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</main>
+
+</div>
+
+<script src="../js/main.js"></script>
+
+</body>
+
+</html>

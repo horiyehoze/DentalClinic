@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مدیریت بیمه</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="profile">
+
+<img src="../assets/images/admin.png">
+
+<h2>مدیریت بیمه</h2>
+
+</div>
+
+<ul>
+
+<li><a href="#">ثبت بیمه جدید</a></li>
+
+<li><a href="#">بیمه‌های فعال</a></li>
+
+<li><a href="#">بیماران بیمه‌ای</a></li>
+
+<li><a href="#">مطالبات بیمه</a></li>
+
+<li><a href="#">ارسال اسناد</a></li>
+
+<li><a href="#">گزارش بیمه</a></li>
+
+</ul>
+
+</aside>
+
+<main class="content">
+
+<h1>
+
+مدیریت بیمه
+
+</h1>
+
+<form class="insurance-form">
+
+<div class="input-box">
+
+<label>نام بیمار</label>
+
+<input type="text">
+
+</div>
+
+<div class="input-box">
+
+<label>نوع بیمه</label>
+
+<select>
+
+<option>تامین اجتماعی</option>
+
+<option>نیروهای مسلح</option>
+
+<option>سلامت</option>
+
+<option>بانک ملت</option>
+
+<option>بانک ملی</option>
+
+<option>بیمه آسیا</option>
+
+<option>بیمه ایران</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>شماره بیمه</label>
+
+<input type="text">
+
+</div>
+
+<div class="input-box">
+
+<label>درصد پوشش</label>
+
+<input type="number">
+
+</div>
+
+<div class="input-box">
+
+<label>سهم بیمه</label>
+
+<input type="number">
+
+</div>
+
+<div class="input-box">
+
+<label>سهم بیمار</label>
+
+<input type="number">
+
+</div>
+
+<div class="input-box full">
+
+<label>توضیحات</label>
+
+<textarea rows="5"></textarea>
+
+</div>
+
+<button type="submit">
+
+ثبت اطلاعات بیمه
+
+</button>
+
+</form>
+
+<table class="insurance-table">
+
+<thead>
+
+<tr>
+
+<th>بیمار</th>
+
+<th>بیمه</th>
+
+<th>شماره بیمه</th>
+
+<th>پوشش</th>
+
+<th>وضعیت</th>
+
+<th>عملیات</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>علی رضایی</td>
+
+<td>تامین اجتماعی</td>
+
+<td>123456789</td>
+
+<td>70%</td>
+
+<td><span class="paid">فعال</span></td>
+
+<td>
+
+<button class="view-btn">مشاهده</button>
+
+<button class="edit-btn">ویرایش</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>زهرا محمدی</td>
+
+<td>بیمه ایران</td>
+
+<td>987654321</td>
+
+<td>50%</td>
+
+<td><span class="paid">فعال</span></td>
+
+<td>
+
+<button class="view-btn">مشاهده</button>
+
+<button class="edit-btn">ویرایش</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</main>
+
+</div>
+
+<script src="../js/main.js"></script>
+
+</body>
+
+</html>

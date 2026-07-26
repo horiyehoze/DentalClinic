@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مدیریت درمان ها</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="profile">
+
+<img src="../assets/images/admin.png">
+
+<h2>مدیریت درمان ها</h2>
+
+</div>
+
+<ul>
+
+<li><a href="#"><i class="fa-solid fa-plus"></i> ثبت درمان</a></li>
+
+<li><a href="#"><i class="fa-solid fa-list"></i> لیست درمان ها</a></li>
+
+<li><a href="#"><i class="fa-solid fa-image"></i> تصاویر درمان</a></li>
+
+<li><a href="#"><i class="fa-solid fa-money-bill-wave"></i> پرداخت ها</a></li>
+
+<li><a href="#"><i class="fa-solid fa-chart-column"></i> گزارشات</a></li>
+
+</ul>
+
+</aside>
+
+<main class="content">
+
+<h1>
+
+مدیریت درمان ها
+
+</h1>
+
+<div class="top-actions">
+
+<input type="text" placeholder="جستجوی بیمار یا درمان">
+
+<button class="primary-btn">
+
+<i class="fa-solid fa-plus"></i>
+
+ثبت درمان جدید
+
+</button>
+
+</div>
+
+<table class="treatment-table">
+
+<thead>
+
+<tr>
+
+<th>کد</th>
+
+<th>بیمار</th>
+
+<th>پزشک</th>
+
+<th>نوع درمان</th>
+
+<th>هزینه</th>
+
+<th>پرداخت</th>
+
+<th>تاریخ</th>
+
+<th>عملیات</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>TR001</td>
+
+<td>علی رضایی</td>
+
+<td>دکتر شیما سلطان زاده</td>
+
+<td>ترمیم کامپوزیت</td>
+
+<td>4,500,000</td>
+
+<td><span class="paid">تسویه</span></td>
+
+<td>1404/08/20</td>
+
+<td>
+
+<button class="view-btn">مشاهده</button>
+
+<button class="edit-btn">ویرایش</button>
+
+<button class="delete-btn">حذف</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>TR002</td>
+
+<td>زهرا محمدی</td>
+
+<td>دکتر بیتا میرسلطانی</td>
+
+<td>درمان ریشه</td>
+
+<td>8,000,000</td>
+
+<td><span class="unpaid">بدهکار</span></td>
+
+<td>1404/08/21</td>
+
+<td>
+
+<button class="view-btn">مشاهده</button>
+
+<button class="edit-btn">ویرایش</button>
+
+<button class="delete-btn">حذف</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</main>
+
+</div>
+
+<script src="../js/main.js"></script>
+
+</body>
+
+</html>
